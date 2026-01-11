@@ -1,0 +1,58 @@
+[
+  { "user_id": 1, "item_id": "F1", "item_name": "Inception", "rating": 5.0 },
+  { "user_id": 2, "item_id": "F1", "item_name": "Inception", "rating": 4.5 },
+  { "user_id": 3, "item_id": "F1", "item_name": "Inception", "rating": 4.0 },
+  { "user_id": 6, "item_id": "F1", "item_name": "Inception", "rating": 4.5 },
+
+  { "user_id": 1, "item_id": "F2", "item_name": "The Matrix", "rating": 5.0 },
+  { "user_id": 2, "item_id": "F2", "item_name": "The Matrix", "rating": 5.0 },
+  { "user_id": 4, "item_id": "F2", "item_name": "The Matrix", "rating": 4.5 },
+  { "user_id": 5, "item_id": "F2", "item_name": "The Matrix", "rating": 4.0 },
+  { "user_id": 7, "item_id": "F2", "item_name": "The Matrix", "rating": 4.5 },
+
+  { "user_id": 2, "item_id": "F3", "item_name": "Interstellar", "rating": 4.0 },
+  { "user_id": 3, "item_id": "F3", "item_name": "Interstellar", "rating": 4.5 },
+  { "user_id": 4, "item_id": "F3", "item_name": "Interstellar", "rating": 5.0 },
+  { "user_id": 6, "item_id": "F3", "item_name": "Interstellar", "rating": 4.5 },
+
+  { "user_id": 1, "item_id": "F4", "item_name": "The Godfather", "rating": 5.0 },
+  { "user_id": 3, "item_id": "F4", "item_name": "The Godfather", "rating": 4.5 },
+  { "user_id": 8, "item_id": "F4", "item_name": "The Godfather", "rating": 5.0 },
+
+  { "user_id": 2, "item_id": "F5", "item_name": "Avatar", "rating": 3.0 },
+  { "user_id": 4, "item_id": "F5", "item_name": "Avatar", "rating": 3.5 },
+  { "user_id": 5, "item_id": "F5", "item_name": "Avatar", "rating": 4.0 },
+  { "user_id": 6, "item_id": "F5", "item_name": "Avatar", "rating": 3.5 },
+
+  { "user_id": 1, "item_id": "F6", "item_name": "Joker", "rating": 4.0 },
+  { "user_id": 2, "item_id": "F6", "item_name": "Joker", "rating": 4.5 },
+  { "user_id": 3, "item_id": "F6", "item_name": "Joker", "rating": 4.0 },
+  { "user_id": 5, "item_id": "F6", "item_name": "Joker", "rating": 3.5 },
+  { "user_id": 7, "item_id": "F6", "item_name": "Joker", "rating": 4.0 },
+
+  { "user_id": 4, "item_id": "F7", "item_name": "Titanic", "rating": 3.0 },
+  { "user_id": 5, "item_id": "F7", "item_name": "Titanic", "rating": 3.5 },
+  { "user_id": 8, "item_id": "F7", "item_name": "Titanic", "rating": 4.0 },
+
+  { "user_id": 1, "item_id": "F8", "item_name": "Pulp Fiction", "rating": 5.0 },
+  { "user_id": 2, "item_id": "F8", "item_name": "Pulp Fiction", "rating": 4.5 },
+  { "user_id": 3, "item_id": "F8", "item_name": "Pulp Fiction", "rating": 5.0 },
+  { "user_id": 4, "item_id": "F8", "item_name": "Pulp Fiction", "rating": 4.5 },
+  { "user_id": 6, "item_id": "F8", "item_name": "Pulp Fiction", "rating": 5.0 },
+
+  { "user_id": 2, "item_id": "F9", "item_name": "Fight Club", "rating": 5.0 },
+  { "user_id": 3, "item_id": "F9", "item_name": "Fight Club", "rating": 4.5 },
+  { "user_id": 7, "item_id": "F9", "item_name": "Fight Club", "rating": 4.5 },
+
+  { "user_id": 1, "item_id": "F10", "item_name": "Forrest Gump", "rating": 4.5 },
+  { "user_id": 4, "item_id": "F10", "item_name": "Forrest Gump", "rating": 4.0 },
+  { "user_id": 6, "item_id": "F10", "item_name": "Forrest Gump", "rating": 4.5 },
+
+  { "user_id": 3, "item_id": "F11", "item_name": "The Dark Knight", "rating": 5.0 },
+  { "user_id": 5, "item_id": "F11", "item_name": "The Dark Knight", "rating": 5.0 },
+  { "user_id": 7, "item_id": "F11", "item_name": "The Dark Knight", "rating": 4.5 },
+
+  { "user_id": 2, "item_id": "F12", "item_name": "Gladiator", "rating": 4.0 },
+  { "user_id": 4, "item_id": "F12", "item_name": "Gladiator", "rating": 4.5 },
+  { "user_id": 6, "item_id": "F12", "item_name": "Gladiator", "rating": 4.0 }
+]
